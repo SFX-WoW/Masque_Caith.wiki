@@ -2,6 +2,9 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [10.1.0](#1010)
+- [10.0.7](#1007)
+- [10.0.5](#1005)
 - [10.0.3](#1003)
 - [10.0.2](#1002)
 - [10.0.1](#1001)
@@ -54,92 +57,114 @@
 
 </p></details>
 
+## [10.1.0][Top]
+
+## 10.1.0
+
+### Release Notes
+
+- Added an `IconTexture` for the **AddOns** menu. (#49)
+- Updated the `API_VERSION` to `100100`.
+- Updated the folder structure.
+- Updated the `Interface` version for **Retail** to `100100`. (#48)
+- Updated the `X-Discord` ToC entry.
+
+## [10.0.7][Top]
+
+- Updated the `Interface` version for **Retail** to `100007`. (#47)
+
+## [10.0.5][Top]
+
+- Updated the `Interface` version for **Retail** to `100005`. (#45)
+- Updated the `Interface` version for **Wrath Classic** to `30401`. (#44)
+- Updated the skin for **Masque** `10.0.5`. (#46)
+
 ## [10.0.3][Top]
 
 - Minor code clean-up.
-- Updated the `API_VERSION` to `100002`. (#28)
-- Updated the `Interface` version for _Retail_ to `100002`. (#29)
+- Updated the `API_VERSION` to `100002`. (#41)
+- Updated the `Interface` version for **Retail** to `100002`. (#42)
 
 ## [10.0.2][Top]
 
-- Fixed an issue that allowed the `HotKey`, `Duration` and `Name` text to extend beyond the button.
+- Fixed an issue that allowed the `HotKey`, `Duration` and `Name` text to extend beyond the button. (#40)
 
 ## [10.0.1][Top]
 
-- Fixed an erroneous texture path.
+- Fixed an erroneous texture path. (#39)
 
 ## [10.0.0][Top]
 
-- Removed the _TBC Classic_ ToC file.
-- Updated the `Interface` version for _Retail_ to `100000`.
-- Updated the skins for Masque 10.0.0.
+- Removed the **TBC Classic** ToC file.
+- Updated the `Interface` version for **Retail** to `100000`. (#37)
+- Updated the skins for *Masque* `10.0.0`. (#38)
 
 ## [9.2.7][Top]
 
-- Updated the `Interface` version for _Retail_ to `90207`.
+- Updated the `Interface` version for **Retail** to `90207`. (#36)
 
 ## [9.2.6][Top]
 
-- Added _Wrath of the Lich King Classic_ support.
+- Added **Wrath of the Lich King Classic** support. (#35)
 
 ## [9.2.5][Top]
 
-- Updated the `Interface` version for _Retail_ to `90205`.
+- Updated the `Interface` version for **Retail** to `90205`. (#34)
 
 ## [9.2.1][Top]
 
-- Updated the `Interface` version for _Classic_ to `11403`.
-- Updated the `Interface` version for _TBC Classic_ to `20504`.
+- Updated the `Interface` version for **Classic Era** to `11403`. (#29)
+- Updated the `Interface` version for **TBC Classic** to `20504`. (#30)
 
 ## [9.2.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90200`.
-- Updated the `Interface` version for _Classic_ to `11402`.
-- Updated the `Interface` version for _TBC Classic_ to `20503`.
+- Updated the `Interface` version for **Retail** to `90200`. (#26)
+- Updated the `Interface` version for **Classic Era** to `11402`. (#25)
+- Updated the `Interface` version for **TBC Classic** to `20503`. (#24)
 
 ## [9.1.5][Top]
 
 - Switched to a unified package.
-- Updated the `Interface` version for _Classic_ to `11401`.
-- Updated the `Interface` version for _Retail_ to `90105`.
+- Updated the `Interface` version for **Classic Era** to `11401`. (#21)
+- Updated the `Interface` version for **Retail** to `90105`. (#22)
 
 ## [9.1.2][Top]
 
 - Added support for the `IconOverlay2` (Conduit Frame) item button region.
 - All textures have been recreated from the source at a higher resolution.
 - Lowered the level of the `JunkIcon` region.
-- Switched to Masque's default `Backdrop` textures for _Action_, _Item_ and _Pet_ buttons.
+- Switched to Masque's default `Backdrop` textures for **Action**, **Item** and **Pet** buttons.
 - Updated the level of the `HotKey`, `Count` and `Duration` regions so that they appear above other regions.
 
 ## [9.1.1][Top]
 
-- Updated the `Interface` version for _Classic_ to `11400`.
-- Updated the `Interface` version for  _TBC Classic_ to `20502`.
+- Updated the `Interface` version for **Classic Era** to `11400`. (#19)
+- Updated the `Interface` version for  **TBC Classic** to `20502`. (#20)
 
 ## [9.1.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90100`.
+- Updated the `Interface` version for **Retail** to `90100`. (#18)
 
 ## [9.0.6][Top]
 
-- Added _Burning Crusade Classic_ support.
-- Added Wago.io support.
-- Updated the `Interface` version for _Classic_ to `11307`.
+- Added **Burning Crusade Classic** support. (#16)
+- Added **Wago.io** support. (#15)
+- Updated the `Interface` version for **Classic Era** to `11307`. (#17)
 
 ## [9.0.5][Top]
 
-- Updated the `Interface` version for _Classic_ to `11306`.
-- Updated the `Interface` version for _Retail_ to `90005`.
+- Updated the `Interface` version for **Classic Era** to `11306`.
+- Updated the `Interface` version for **Retail** to `90005`.
 
 ## [9.0.1][Top]
 
 - Changed `Masque_Version` to `API_VERSION`.
 - Updated the `API_VERSION` to `90002`.
-- Updated the `Interface` version for _Retail_ to `90002`.
+- Updated the `Interface` version for **Retail** to `90002`.
 
 ## [9.0.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90001`.
+- Updated the `Interface` version for **Retail** to `90001`. (#13)
 
 ## [8.3.2][Top]
 
@@ -152,8 +177,8 @@
 
 ## [8.3.0][Top]
 
-- Updated the _Classic_ ToC to `11305`.
-- Updated the _Retail_ ToC to `80300`.
+- Updated the **Classic Era** ToC to `11305`. (#9)
+- Updated the **Retail** ToC to `80300`. (#9)
 - Updated frFR. (Peamouth44)
 - Updated itIT. (Faniel80)
 
@@ -164,12 +189,12 @@
 
 ## [8.2.5][Top]
 
-- Updated the skin info for _Masque_'s UI changes.
-- Added _Classic_ support.
+- Updated the skin info for **Masque**'s UI changes.
+- Added **Classic Era** support.
 - Added a `Shadow` texture.
 - Added a `NewAction` texture.
 - Added an `AutoCastable` texture.
-- Added support for new regions added in _Masque_.
+- Added support for new regions added in **Masque**.
 - The following regions now use a color instead of a texture:
   - `Backdrop`
   - `Flash`
@@ -262,7 +287,7 @@
 
 - Renamed to Masque_Caith.
 - Updated the ToC to `40200`.
-- Updated to the latest _Masque_ API.
+- Updated to the latest **Masque** API.
 - Updated the Locales.
 
 ## [4.0.62][Top]
