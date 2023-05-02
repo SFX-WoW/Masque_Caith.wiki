@@ -59,10 +59,6 @@
 
 ## [10.1.0][Top]
 
-## 10.1.0
-
-### Release Notes
-
 - Added an `IconTexture` for the **AddOns** menu. (#49)
 - Updated the `API_VERSION` to `100100`.
 - Updated the folder structure.
